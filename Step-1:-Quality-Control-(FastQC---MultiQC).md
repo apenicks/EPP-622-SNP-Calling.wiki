@@ -32,9 +32,9 @@ This gives the total reads, then the total bases, then the average read length f
 
 ### Results
 
-MultiQC report path: `/lustre/isaac24/proj/UTK0505/apenicks/test2/analyses/02_multiqc/\test2_multiqc.report.html
-`
-MultiQC name: 'test2_multiqc.report.html'
+MultiQC report path: `/lustre/isaac24/proj/UTK0505/apenicks/test2/analyses/02_multiqc/\test2_multiqc.report.html`
+
+MultiQC name: `test2_multiqc.report.html`
 
 One sample has adapter and polyG issues, one sample has low quality, one sample has low coverage, and one is problem free. Label each sample below with its quality issues.
 For each sample, report R1 + R2.
