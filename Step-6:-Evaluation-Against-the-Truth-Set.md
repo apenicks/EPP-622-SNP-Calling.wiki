@@ -21,6 +21,15 @@ python3 evaluate_snps_v4.py \
   --all-samples --tag gentle --outdir stringent_eval_out
 ```
 
+Filtering the raw variants across these distinct tiers facilitates a side-by-side performance comparison using the evaluation scripts.
+
+```
+python3 evaluate_snps_v4.py \
+  --truth truth_snps.vcf \
+  --calls yeast_samples_raw.vcf.gz \
+  --all-samples --tag raw --outdir raw_eval_out
+```
+
 ## Directory structure
 
 From `this folder` that holds all my analysis, here is the directory structure:
