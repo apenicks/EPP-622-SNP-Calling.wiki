@@ -14,15 +14,23 @@ I chose Stringent Filtered Sample A and B for the false negative representation 
 
 Stringent Sample A 
 Chromosome: NC_001133.9 Position: 160,949 (FN)
-In Stringent Sample A at position NC_001133.9:160,949, this false negative occurred because the stringent filter's strict cutoffs discarded a true mutation that failed to meet its elevated quality thresholds. When inspecting the read alignment in JBrowse at this coordinate, the true variant was likely dropped due to localized low read depth, lower mapping quality scores, or reads where the variant base appeared near read ends.
+
+In Stringent Sample A at position NC_001133.9:160,949, this false negative likely occurred because the stringent filter's strict cutoffs discarded a true mutation that failed to meet its elevated quality thresholds. When inspecting the read alignment in JBrowse at this coordinate, the true variant was likely dropped due to localized low read depth, lower mapping quality scores, or reads where the variant base appeared near read ends.
+
 <img width="795" height="57" alt="image" src="https://github.com/user-attachments/assets/f05c9f24-83ec-4b15-9ee7-7933f58fe177" />
 
 <img width="1226" height="720" alt="image" src="https://github.com/user-attachments/assets/4b4b833a-86fb-47c2-ae91-bb2318bcf50a" />
 
+
 Stringent Sample B 
 Chromosome: NC_001133.9 Position: 8,027 (FN)
+
+The false negative is a consequence of over-filtering: a true variant was discarded because it narrowly missed the stringent tier's strict coverage, base quality, or mapping quality requirements.
+
 <img width="795" height="57" alt="image" src="https://github.com/user-attachments/assets/b2d8e669-8619-4adc-8c92-3a519df4244d" />
+
 <img width="1226" height="722" alt="image" src="https://github.com/user-attachments/assets/3d3ed726-a2bd-41f8-8b2e-9d57ef4c286f" />
+
 
 Raw Sample D
 Chromosome: NC_001136.10 Position: 13,644 (FP)
