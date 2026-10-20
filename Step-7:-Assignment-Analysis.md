@@ -8,7 +8,7 @@ Filtering sequencing reads removes adapter artifacts, homopolymer tails, and low
 In the results table, the raw datasets maintain strong sensitivity (high TPs around 4,855–4,875 and low FPs), though Sample B inherently suffers higher initial false negatives (578) due to its low coverage. Applying gentle or strict filtering drastically alters outcomes: gentle filtering causes massive false-positive spikes (up to 4,865 FPs), while strict filtering sharply truncates true calls and elevates false negatives up to 4,772, demonstrating how miscalibrated thresholds distort accuracy.   
 Filtering is a good idea when targeted at specific platform errors, such as removing polyG tails or adapters in Sample D to prevent miscalled variants. It is a bad idea when applied blindly or over-aggressively—especially on low-coverage samples like Sample B—where trimming marginal reads destroys the necessary statistical support for true alleles, directly driving up false negatives. 
 
-> Q3.) Pick **two false negatives** and **two false positives**, from any sample. For each, tell me the sample, tell me the chromosome and coordinate location, put in a screenshot of IGV or JBrowse, and explain the specific cause of the FN or FP call.
+**Q3.) Pick **two false negatives** and **two false positives**, from any sample. For each, tell me the sample, tell me the chromosome and coordinate location, put in a screenshot of IGV or JBrowse, and explain the specific cause of the FN or FP call.**
 
 I chose Stringent Filtered Sample A and B for the false negative representation and Raw Sample D and Gentle Filtered Sample D. I reviewed the sample data in the eval_out files and used 'head Sample_A_R_stringent_false_negatives.tsv' and 'head Sample_B_R_stringent_false_negatives.tsv' in the Stringent_eval_out output directory. Then used 'head Sample_D_R_raw_false_positives.tsv' in the raw_eval_out directory and 'head Sample_D_R_gentle_false_positives.tsv' in the gentle_eval_out output directory. 
 
@@ -18,6 +18,7 @@ Chromosome: NC_001133.9 Position: 160,949 (FN)
 In Stringent Sample A at position NC_001133.9:160,949, this false negative likely occurred because the stringent filter's strict cutoffs discarded a true mutation that failed to meet its elevated quality thresholds. When inspecting the read alignment in JBrowse at this coordinate, the true variant was likely dropped due to localized low read depth, lower mapping quality scores, or reads where the variant base appeared near read ends.
 
 <img width="795" height="57" alt="image" src="https://github.com/user-attachments/assets/f05c9f24-83ec-4b15-9ee7-7933f58fe177" />
+
 
 <img width="1226" height="720" alt="image" src="https://github.com/user-attachments/assets/4b4b833a-86fb-47c2-ae91-bb2318bcf50a" />
 
@@ -29,6 +30,7 @@ The false negative is a consequence of over-filtering: a true variant was discar
 
 <img width="795" height="57" alt="image" src="https://github.com/user-attachments/assets/b2d8e669-8619-4adc-8c92-3a519df4244d" />
 
+
 <img width="1226" height="722" alt="image" src="https://github.com/user-attachments/assets/3d3ed726-a2bd-41f8-8b2e-9d57ef4c286f" />
 
 
@@ -39,14 +41,18 @@ The false positive likely occurred because the filtering parameters were non-exi
 
 <img width="564" height="49" alt="image" src="https://github.com/user-attachments/assets/9ba89c0f-6df0-41af-b1d4-85d7e37905ed" />
 
+
 <img width="1006" height="552" alt="image" src="https://github.com/user-attachments/assets/24e2e1c3-10cf-457f-ade4-c4949e54f43c" />
 
 Gentle Filter Sample D
 Chromosome: NC_001137.3 Position: 91920 (FP)
+
+The false positive likely occurred because the filtering parameters were too lenient in the gentle set to fully strip away background errors, allowing minor misalignments or low-quality base mismatches to slip through and be incorrectly flagged as true variants.
+
 <img width="596" height="45" alt="image" src="https://github.com/user-attachments/assets/93e5f6df-c626-4224-865a-363b70b021e1" />
+
+
 <img width="1164" height="686" alt="image" src="https://github.com/user-attachments/assets/c402daf0-6c24-4ff6-a643-57a9666d0e8e" />
-
-
 
 
 ## AI Analysis - Pipeline Audit
