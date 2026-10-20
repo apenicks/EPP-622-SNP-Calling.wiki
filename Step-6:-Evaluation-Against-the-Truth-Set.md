@@ -39,10 +39,10 @@ tree .
 ```
 
 Gentle
-https://github.com/apenicks/EPP-622-SNP-Calling/issues/1#issue-5904704054
+<img width="724" height="448" alt="image" src="https://github.com/user-attachments/assets/d6ab81a4-bf13-4354-ab55-3b0f129e84e5" />
 
 Stringent
-https://github.com/apenicks/EPP-622-SNP-Calling/issues/2#issue-5904706701
+<img width="726" height="448" alt="image" src="https://github.com/user-attachments/assets/1282431c-b8b8-4993-b335-7997ee8d6767" />
 
 
 ### Results
