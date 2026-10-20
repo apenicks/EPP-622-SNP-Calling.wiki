@@ -9,18 +9,31 @@ In the results table, the raw datasets maintain strong sensitivity (high TPs aro
 Filtering is a good idea when targeted at specific platform errors, such as removing polyG tails or adapters in Sample D to prevent miscalled variants. It is a bad idea when applied blindly or over-aggressively—especially on low-coverage samples like Sample B—where trimming marginal reads destroys the necessary statistical support for true alleles, directly driving up false negatives. 
 
 > Q3.) Pick **two false negatives** and **two false positives**, from any sample. For each, tell me the sample, tell me the chromosome and coordinate location, put in a screenshot of IGV or JBrowse, and explain the specific cause of the FN or FP call.
-> To identify the specific locations of false negatives across samples, I ran 'head Sample_A_R_stringent_false_negatives.tsv' and 'head Sample_B_R_stringent_false_negatives.tsv'. The generated TSV tables provided the genomic coordinates, chromosome IDs, and base substitutions (reference vs. alternate alleles) for each uncalled variant. For my report, I selected representative false negative examples from Samples A and B within the stringent evaluation output. Although all samples were evaluated, I was only able to locate a single false positive in Sample D 'head Sample_D_R_gentle_false_positives.tsv' within the gentle evaluation directory. Below is the jBrowse evaluation. 
 
-Raw variant calls contain sequencing errors, PCR artifacts, and ambiguities that introduce false positives and negatives. Executing gentle and stringent filtering allows us to evaluate these tiers and ensures that technical issues can be eliminated without over-filtering real biological mutations.
+I chose Stringent Filtered Sample A and B for the false negative representation and Raw Sample D and Gentle Filtered Sample D. I reviewed the sample data in the eval_out files and used 'head Sample_A_R_stringent_false_negatives.tsv' and 'head Sample_B_R_stringent_false_negatives.tsv' in the Stringent_eval_out output directory. Then used 'head Sample_D_R_raw_false_positives.tsv' in the raw_eval_out directory and 'head Sample_D_R_gentle_false_positives.tsv' in the gentle_eval_out output directory. 
 
-> Sample A- False Negative
-https://github.com/apenicks/EPP-622-SNP-Calling/issues/3#issue-5926881038
+Stringent Sample A 
+Chromosome: NC_001133.9 Position: 160,949 (FN)
+<img width="795" height="57" alt="image" src="https://github.com/user-attachments/assets/f05c9f24-83ec-4b15-9ee7-7933f58fe177" />
+<img width="1226" height="720" alt="image" src="https://github.com/user-attachments/assets/4b4b833a-86fb-47c2-ae91-bb2318bcf50a" />
 
-> Sample B- False Negative
-https://github.com/apenicks/EPP-622-SNP-Calling/issues/4#issue-5926895990
+Stringent Sample B 
+Chromosome: NC_001133.9 Position: 8,027 (FN)
+<img width="795" height="57" alt="image" src="https://github.com/user-attachments/assets/b2d8e669-8619-4adc-8c92-3a519df4244d" />
+<img width="1226" height="722" alt="image" src="https://github.com/user-attachments/assets/3d3ed726-a2bd-41f8-8b2e-9d57ef4c286f" />
 
-> Sample D- False Positive 
-https://github.com/apenicks/EPP-622-SNP-Calling/issues/5#issue-5926900382
+Raw Sample D
+Chromosome: NC_001136.10 Position: 13,644 (FP)
+<img width="564" height="49" alt="image" src="https://github.com/user-attachments/assets/9ba89c0f-6df0-41af-b1d4-85d7e37905ed" />
+<img width="1006" height="552" alt="image" src="https://github.com/user-attachments/assets/24e2e1c3-10cf-457f-ade4-c4949e54f43c" />
+
+Gentle Filter Sample D
+Chromosome: NC_001137.3 Position: 91920 (FP)
+<img width="596" height="45" alt="image" src="https://github.com/user-attachments/assets/93e5f6df-c626-4224-865a-363b70b021e1" />
+<img width="1164" height="686" alt="image" src="https://github.com/user-attachments/assets/c402daf0-6c24-4ff6-a643-57a9666d0e8e" />
+
+
+
 
 ## AI Analysis - Pipeline Audit
 
