@@ -34,7 +34,11 @@ The false negative is a consequence of over-filtering: a true variant was discar
 
 Raw Sample D
 Chromosome: NC_001136.10 Position: 13,644 (FP)
+
+The false positive likely occurred because the filtering parameters were non-existent (in the raw set) to strip away technical or background errors allowing for misalignments or low-quality base mismatches to be mistaken and flagged as true variants. 
+
 <img width="564" height="49" alt="image" src="https://github.com/user-attachments/assets/9ba89c0f-6df0-41af-b1d4-85d7e37905ed" />
+
 <img width="1006" height="552" alt="image" src="https://github.com/user-attachments/assets/24e2e1c3-10cf-457f-ade4-c4949e54f43c" />
 
 Gentle Filter Sample D
