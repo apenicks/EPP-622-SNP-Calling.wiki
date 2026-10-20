@@ -4,7 +4,7 @@ Your Name: Amanda
 
 Server: sphinx
 
-Repository URL: https://github.com/apenicks/EPP-622/edit/main/EPP622-2026-SNPCalling
+Repository URL: https://github.com/apenicks/EPP-622-SNP-Calling/wiki
 
 ## Setup
 
