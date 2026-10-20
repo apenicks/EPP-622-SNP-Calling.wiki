@@ -43,5 +43,5 @@ For each sample, report R1 + R2.
 | --- | --- | --- | --- |
 | A | 1,609,300 | 241,395,000 | Problem Free |
 | B | 321,860 | 48,279,000 | Low Coverage |
-| C | 1609,300 | 241,395,000 | Low Quality |
-| D | 1,609,300 | 241,395,000 | Adapter and polyG issues |
+| C | 1609,300 | 241,395,000 | Adapter and polyG issues |
+| D | 1,609,300 | 241,395,000 | Low Quality |
